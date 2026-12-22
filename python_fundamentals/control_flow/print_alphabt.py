@@ -3,4 +3,4 @@ alphabet = ""
 for i in range(97, 123):
     if chr(i) != 'q' and chr(i) != 'e':
         alphabet += chr(i)
-print("{}".format(alphabet))
+print("{}".format(alphabet), end="")
